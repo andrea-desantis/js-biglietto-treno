@@ -23,16 +23,16 @@ let prezzoPerKm = 0.21 * kmVoluti ;
 if (eta >= 65){
        
     prezzoTot = prezzoPerKm / 100 * 60;
-    console.log(prezzoTot + ' euro');
+    console.log(prezzoTot.toFixed(2) + ' euro');
 }
 // se l eta è inferiore ai 18 anni 
 else if(eta < 18){
     prezzoTot = prezzoPerKm / 100 * 80;
-    console.log(prezzoTot + ' euro');
+    console.log(prezzoTot.toFixed(2) + ' euro');
 }
 // in qualsiasi altro caso
 else {
-console.log(prezzoPerKm)
+console.log(prezzoPerKm.toFixed(2))
 }
 
 
